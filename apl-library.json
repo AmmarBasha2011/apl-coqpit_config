@@ -1,20 +1,20 @@
 {
-  "name": "coqpit_config",
-  "package": "coqpit-config",
-  "version": "1.0.0",
-  "title": "مكتبة coqpit_config — مكتبة coqpit للغة APL للغة APL",
-  "description": "مكتبة coqpit للغة APL. كلمات عربية للغة APL تلف حزمة coqpit.",
-  "entry": "coqpit_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coqpit-config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coqpit_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coqpit_config"
+ "name": "coqpit_config",
+ "package": "coqpit-config",
+ "version": "1.0.0",
+ "title": "مكتبة coqpit_config للغة APL",
+ "description": "مكتبة coqpit للغة APL. كلمات عربية للغة APL تلف حزمة coqpit.",
+ "entry": "coqpit_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coqpit-config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coqpit_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coqpit_config"
 }
